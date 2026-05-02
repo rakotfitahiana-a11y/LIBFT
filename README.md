@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by henirako.*
+# LIBFT
 
 ## Description
 
@@ -37,13 +37,6 @@ It contains implementations of standard C library functions (Libc functions), ad
 
 ### Installation and Setup
 
-Clone the repository:
-```bash
-git clone git@vogsphere.42antananarivo.mg:vogsphere/intra-uuid-70ff14d8-daa2-4a6f-a80f-f39927dbd56a-7176541-henirako libft
-```
-```bash
-cd libft
-```
 Build the project using the Makefile:
 ```bash
 make
